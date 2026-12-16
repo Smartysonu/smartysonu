@@ -197,13 +197,13 @@
   <g class="idd-d1">
     <rect x="462" y="148" width="174" height="114" rx="12" fill="#091022" stroke="#182647" stroke-width="1.2"/>
     <text x="482" y="172" class="idd-mono" font-size="10.5" fill="#64748b" letter-spacing="1">EXPERIENCE</text>
-    <text x="482" y="220" class="idd-display" font-size="48" font-weight="800" fill="#ff354f">6+</text>
+    <text x="482" y="220" class="idd-display" font-size="48" font-weight="800" fill="#ff354f">7+</text>
     <text x="482" y="246" class="idd-mono" font-size="10" fill="#64748b">YEARS IN TECH</text>
 
     <rect x="652" y="148" width="174" height="114" rx="12" fill="#091022" stroke="#182647" stroke-width="1.2"/>
     <text x="672" y="172" class="idd-mono" font-size="10.5" fill="#64748b" letter-spacing="1">ANGULAR</text>
-    <text x="672" y="220" class="idd-display" font-size="40" font-weight="800" fill="#247bff">v6–19</text>
-    <text x="672" y="246" class="idd-mono" font-size="10" fill="#64748b">VERSIONS 6–19</text>
+    <text x="672" y="220" class="idd-display" font-size="40" font-weight="800" fill="#247bff">v6–22</text>
+    <text x="672" y="246" class="idd-mono" font-size="10" fill="#64748b">ANGULAR EXPERIENCE</text>
 
     <rect x="842" y="148" width="174" height="114" rx="12" fill="#091022" stroke="#182647" stroke-width="1.2"/>
     <text x="862" y="172" class="idd-mono" font-size="10.5" fill="#64748b" letter-spacing="1">IMPACT</text>
@@ -221,7 +221,7 @@
     <rect x="462" y="528" width="554" height="92" rx="12" fill="#091022" stroke="#182647" stroke-width="1.2"/>
     <rect x="484" y="544" width="44" height="20" rx="4" fill="#ff354f"/>
     <text x="506" y="558" text-anchor="middle" class="idd-mono" font-size="10" font-weight="700" fill="#ffffff">NOW</text>
-    <text x="484" y="586" class="idd-body" font-size="17" font-weight="700" fill="#ffffff">Building scalable enterprise applications</text>
+    <text x="484" y="586" class="idd-body" font-size="17" font-weight="700" fill="#ffffff">AI-assisted development &amp; parallel delivery</text>
     <text x="484" y="606" class="idd-mono" font-size="11.5" fill="#64748b">Angular Lead · Consultant · Generative &amp; Agentic AI.</text>
   </g>
 </svg>

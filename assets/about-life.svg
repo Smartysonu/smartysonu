@@ -198,7 +198,7 @@
     <g class="about-c1">
       <path d="M9 4l-5.5 5.5 5.5 5.5m9-11l5.5 5.5-5.5 5.5m-2.5-13l-4 15" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
       <text x="38" y="12" class="about-body" font-size="17" font-weight="700" fill="#f8fafc">Angular &amp; Full-Stack Systems</text>
-      <text x="38" y="32" class="about-mono" font-size="11" fill="#64748b">Angular, Vue.js, Node, Express &amp; GraphQL.</text>
+      <text x="38" y="32" class="about-mono" font-size="11" fill="#64748b">Angular 22, Vue, Node, Express &amp; GraphQL.</text>
       <line x1="0" y1="46" x2="412" y2="46" stroke="#15203b" stroke-width="1"/>
     </g>
   </g>
@@ -206,8 +206,8 @@
   <g transform="translate(24, 354)">
     <g class="about-c2">
       <path d="M7 15a4.8 4.8 0 0 1-.5-9.5A6.2 6.2 0 0 1 19 7.5a4.2 4.2 0 0 1 .9 8.4H7z" stroke="#3b82f6" stroke-width="1.8" fill="none" stroke-linejoin="round"/>
-      <text x="38" y="12" class="about-body" font-size="17" font-weight="700" fill="#f8fafc">Performance, Testing &amp; CI/CD</text>
-      <text x="38" y="32" class="about-mono" font-size="11" fill="#64748b">Performance, automation &amp; testing.</text>
+      <text x="38" y="12" class="about-body" font-size="17" font-weight="700" fill="#f8fafc">AI-Assisted Engineering</text>
+      <text x="38" y="32" class="about-mono" font-size="11" fill="#64748b">Parallel tasks, automation, testing &amp; CI/CD.</text>
       <line x1="0" y1="46" x2="412" y2="46" stroke="#15203b" stroke-width="1"/>
     </g>
   </g>
@@ -251,7 +251,7 @@
       <text x="593" y="334" text-anchor="middle" class="about-mono" font-size="10" fill="#64748b" letter-spacing="0.9">SONAL / LEADER</text>
 
       <text x="690" y="168" class="about-display" font-size="22" font-weight="800" fill="#ff354f">01</text>
-      <text x="720" y="164" class="about-mono" font-size="11" fill="#cbd5e1">6+ YEARS DELIVERY</text>
+      <text x="720" y="164" class="about-mono" font-size="11" fill="#cbd5e1">7+ YEARS DELIVERY</text>
       <line x1="690" y1="184" x2="900" y2="184" stroke="#15203b" stroke-width="1"/>
 
       <text x="690" y="218" class="about-display" font-size="22" font-weight="800" fill="#ff354f">02</text>
@@ -265,7 +265,7 @@
 
     <text x="502" y="384" class="about-mono" font-size="10.5" fill="#64748b" letter-spacing="1.2">DELIVER AT SCALE.</text>
     <text x="502" y="420" class="about-body" font-size="24" font-weight="700" fill="#ffffff">Enterprise Impact Highlights</text>
-    <text x="502" y="448" class="about-mono" font-size="11.5" fill="#94a3b8">Angular upgrades, performance &amp; automation.</text>
+    <text x="502" y="448" class="about-mono" font-size="11.5" fill="#94a3b8">Angular 22, performance &amp; automation.</text>
     <text x="502" y="486" class="about-mono" font-size="10.5" fill="#475569">01 / 03</text>
   </g>
 
@@ -317,13 +317,13 @@
       <line x1="690" y1="234" x2="900" y2="234" stroke="#15203b" stroke-width="1"/>
 
       <text x="690" y="268" class="about-display" font-size="22" font-weight="800" fill="#38bdf8">03</text>
-      <text x="720" y="264" class="about-mono" font-size="11" fill="#cbd5e1">DELIVERY OWNERSHIP</text>
+      <text x="720" y="264" class="about-mono" font-size="11" fill="#cbd5e1">AI-ASSISTED DELIVERY</text>
       <line x1="690" y1="284" x2="900" y2="284" stroke="#15203b" stroke-width="1"/>
     </g>
 
     <text x="502" y="384" class="about-mono" font-size="10.5" fill="#64748b" letter-spacing="1.2">BUILD TOGETHER.</text>
-    <text x="502" y="420" class="about-body" font-size="24" font-weight="700" fill="#ffffff">Leadership &amp; Technical Guidance</text>
-    <text x="502" y="448" class="about-mono" font-size="11.5" fill="#94a3b8">Helping teams deliver maintainable products.</text>
+    <text x="502" y="420" class="about-body" font-size="24" font-weight="700" fill="#ffffff">Leadership &amp; AI-Assisted Delivery</text>
+    <text x="502" y="448" class="about-mono" font-size="11.5" fill="#94a3b8">Using AI to manage parallel engineering tasks.</text>
     <text x="502" y="486" class="about-mono" font-size="10.5" fill="#475569">03 / 03</text>
   </g>
 
