@@ -14,6 +14,9 @@
   <img src="assets/id-dashboard.svg?v=8" width="100%" alt="Developer Snapshot and Professional Highlights" />
 </div>
 <div align="center">
+  <img src="https://raw.githubusercontent.com/Smartysonu/Smartysonu/activity-output/contribution-activity.svg" width="100%" alt="Animated GitHub contribution calendar. Colors reflect real contribution activity; the scanning animation is decorative." />
+</div>
+<div align="center">
   <img src="assets/connect.svg?v=7" width="100%" alt="Connect with Sonal Priya" />
 </div><p align="center">
   <a href="https://www.linkedin.com/in/sonal-priya-72143814a/">LinkedIn</a>
