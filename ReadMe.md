@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="assets/hero.svg?v=7" width="100%" alt="Sonal Priya — Angular Lead, Consultant & Full-Stack Developer" />
+  <img src="assets/hero.svg?v=8" width="100%" alt="Sonal Priya — Angular Lead, Consultant & Full-Stack Developer" />
 </div>
 <div align="center">
-  <img src="assets/about-life.svg?v=7" width="100%" alt="Capabilities and Three-Slide Professional Snapshot" />
+  <img src="assets/about-life.svg?v=8" width="100%" alt="Capabilities and Three-Slide Professional Snapshot" />
 </div>
 <div align="center">
   <img src="assets/stack.svg?v=7" width="100%" alt="Tech Stack Orbits and Grouped Skills" />
@@ -10,13 +10,14 @@
 Selected engineering work
 Project	What it does	Focus
 Enterprise Angular Platforms	Built scalable Angular applications for enterprise workflows, dashboards & internal tools	Angular + Architecture
-Angular Upgrade Playbook	Led migrations across Angular versions including v6→v12 and v14→v19	Angular Modernization
+Angular Upgrade Playbook	Led migrations from v6 to v12 and v14 to v19; hands-on experience with Angular 22	Angular Modernization
 Full-stack API capabilities	Node.js, Express.js, GraphQL and REST API development	Full-Stack APIs
 Reusable Angular UI	Built reusable responsive components and UI libraries	UI Engineering
 Test Automation & CI/CD	Improved quality with Playwright/Cypress automation and CI/CD workflows that reduced deployment effort	QA + DevOps
+AI-Assisted Engineering	Use AI to work on multiple tasks in parallel, accelerate development, debugging and automation, and review the results	GenAI + Productivity
 
 <div align="center">
-  <img src="assets/id-dashboard.svg?v=7" width="100%" alt="Developer Snapshot and Professional Highlights" />
+  <img src="assets/id-dashboard.svg?v=8" width="100%" alt="Developer Snapshot and Professional Highlights" />
 </div>
 <div align="center">
   <img src="assets/connect.svg?v=7" width="100%" alt="Connect with Sonal Priya" />
